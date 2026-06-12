@@ -1,0 +1,12 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de contexto Claude (não enviar ao GitHub)
+CLAUDE.md
+memory/
+
+# Arquivos temporários
+*.tmp
+*.log
