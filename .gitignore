@@ -6,6 +6,10 @@ desktop.ini
 # Arquivos de contexto Claude (não enviar ao GitHub)
 CLAUDE.md
 memory/
+.claude/
+
+# Backup antigo (HTML monolítico)
+Cozinha Funcional Descomplicada (3).html
 
 # Arquivos temporários
 *.tmp
