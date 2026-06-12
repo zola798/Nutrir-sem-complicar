@@ -82,13 +82,3 @@
         a.style.maxHeight = open ? null : a.scrollHeight + 'px';
       });
     });
-
-    /* ===== Buy buttons guard (link Hotmart ainda não definido) ===== */
-    document.querySelectorAll('.js-buy').forEach((btn) => {
-      btn.addEventListener('click', (ev) => {
-        if (btn.getAttribute('href') === '#') {
-          ev.preventDefault();
-          alert('Link de compra ainda não configurado.\n\nAssim que a Adriana tiver a página do produto no Hotmart, é só substituir o href="#" dos botões de compra pelo link real.');
-        }
-      });
-    });
